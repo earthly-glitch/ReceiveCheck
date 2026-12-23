@@ -1,0 +1,13 @@
+{
+  "simulated": true,
+  "documents": 40,
+  "errorsCaught": 52,
+  "missed": 0,
+  "falseAlarms": 0,
+  "extraction": {
+    "attempted": 0,
+    "failures": 0,
+    "fieldsCorrected": null,
+    "skipped": 40
+  }
+}

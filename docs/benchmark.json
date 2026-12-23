@@ -1,0 +1,33 @@
+{
+  "simulated": true,
+  "query": "SELECT * FROM simulated_lines WHERE org_id='simulated' AND invoice_id='3456'",
+  "runs": 31,
+  "before": {
+    "medianMs": 204.14912399999957,
+    "p95Ms": 735.5133260000002,
+    "plan": [
+      "Seq Scan on simulated_lines  (cost=0.00..2735.00 rows=10 width=93) (actual time=0.723..483.463 rows=10.00 loops=1)",
+      "  Filter: ((org_id = 'simulated'::text) AND (invoice_id = '3456'::text))",
+      "  Rows Removed by Filter: 99990",
+      "  Buffers: local hit=213 read=1022",
+      "Planning:",
+      "  Buffers: shared hit=47",
+      "Planning Time: 0.305 ms",
+      "Execution Time: 483.516 ms"
+    ]
+  },
+  "after": {
+    "medianMs": 2.7428360000012617,
+    "p95Ms": 14.654417999998259,
+    "plan": [
+      "Index Scan using simulated_lines_org_id_invoice_id_idx on simulated_lines  (cost=0.29..24.24 rows=10 width=93) (actual time=0.031..0.051 rows=10.00 loops=1)",
+      "  Index Cond: ((org_id = 'simulated'::text) AND (invoice_id = '3456'::text))",
+      "  Index Searches: 1",
+      "  Buffers: local hit=8 read=4",
+      "Planning:",
+      "  Buffers: shared hit=4, local read=1",
+      "Planning Time: 0.179 ms",
+      "Execution Time: 0.068 ms"
+    ]
+  }
+}

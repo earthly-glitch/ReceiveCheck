@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.expo/
+dist/
+.env
+*.tsbuildinfo
+*.log
+apps/web/next-env.d.ts
+browser-error.png

@@ -1,0 +1,24 @@
+{
+  "name": "receivecheck",
+  "private": true,
+  "packageManager": "pnpm@10.34.10",
+  "scripts": {
+    "check": "pnpm typecheck && pnpm lint && pnpm test",
+    "typecheck": "pnpm -r run typecheck && tsc -p scripts",
+    "lint": "eslint apps packages scripts",
+    "test": "tsx --test packages/core/*.test.ts apps/*/*.test.ts",
+    "setup": "bash scripts/setup.sh",
+    "mobile": "pnpm --filter mobile start",
+    "browser": "tsx scripts/browser.ts",
+    "generate": "pnpm --filter api exec prisma generate"
+  },
+  "devDependencies": {
+    "typescript": "^6",
+    "@types/node": "^24",
+    "eslint": "^10",
+    "typescript-eslint": "^8",
+    "tsx": "^4",
+    "prettier": "^3",
+    "playwright": "^1"
+  }
+}

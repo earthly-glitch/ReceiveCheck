@@ -1,0 +1,9 @@
+.git
+.env*
+**/node_modules
+**/.expo
+**/.next
+**/dist
+docs
+scratch
+*.log

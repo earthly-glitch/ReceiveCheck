@@ -1,0 +1,5122 @@
+[
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Tomatoes",
+        "itemId": "sim-0-0",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 4800,
+        "rate": 500
+      },
+      {
+        "name": "Red onions",
+        "itemId": "sim-0-1",
+        "unit": "kg",
+        "quantity": "80",
+        "price": 3800,
+        "rate": 500
+      },
+      {
+        "name": "Potatoes",
+        "itemId": "sim-0-2",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 3200,
+        "rate": 500
+      },
+      {
+        "name": "Green capsicum",
+        "itemId": "sim-0-3",
+        "unit": "kg",
+        "quantity": "30",
+        "price": 8500,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-0-0",
+        "code": "GV-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-1",
+        "code": "GV-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-2",
+        "code": "GV-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-3",
+        "code": "GV-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-0-0",
+        "received": "80",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-1",
+        "received": "80",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-2",
+        "received": "50",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-3",
+        "received": "30",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Short delivery",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Green Valley Farms",
+      "number": "INV-4821",
+      "currency": "INR",
+      "date": "2026-03-04",
+      "lines": [
+        {
+          "code": "GV-210",
+          "quantity": "100",
+          "price": 4800,
+          "unit": "kg",
+          "net": 480000,
+          "tax": 24000
+        },
+        {
+          "code": "GV-211",
+          "quantity": "80",
+          "price": 3800,
+          "unit": "kg",
+          "net": 304000,
+          "tax": 15200
+        },
+        {
+          "code": "GV-212",
+          "quantity": "50",
+          "price": 3200,
+          "unit": "kg",
+          "net": 160000,
+          "tax": 8000
+        },
+        {
+          "code": "GV-213",
+          "quantity": "30",
+          "price": 8500,
+          "unit": "kg",
+          "net": 255000,
+          "tax": 12750
+        }
+      ],
+      "tax": 59950,
+      "total": 1258950
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Full cream milk",
+        "itemId": "sim-1-0",
+        "unit": "L",
+        "quantity": "100",
+        "price": 6300,
+        "rate": 500
+      },
+      {
+        "name": "Paneer",
+        "itemId": "sim-1-1",
+        "unit": "kg",
+        "quantity": "80",
+        "price": 5300,
+        "rate": 500
+      },
+      {
+        "name": "Butter",
+        "itemId": "sim-1-2",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 4700,
+        "rate": 500
+      },
+      {
+        "name": "Fresh curd",
+        "itemId": "sim-1-3",
+        "unit": "kg",
+        "quantity": "30",
+        "price": 10000,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-1-0",
+        "code": "AM-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-1-1",
+        "code": "AM-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-2",
+        "code": "AM-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-3",
+        "code": "AM-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-1-0",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-1",
+        "received": "80",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-2",
+        "received": "50",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-3",
+        "received": "30",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Price difference"
+    ],
+    "doc": {
+      "supplier": "Amul Dairy",
+      "number": "INV-4828",
+      "currency": "INR",
+      "date": "2026-03-05",
+      "lines": [
+        {
+          "code": "AM-210",
+          "quantity": "100",
+          "price": 6300,
+          "unit": "L",
+          "net": 630000,
+          "tax": 31500
+        },
+        {
+          "code": "AM-211",
+          "quantity": "80",
+          "price": 6500,
+          "unit": "kg",
+          "net": 520000,
+          "tax": 26000
+        },
+        {
+          "code": "AM-212",
+          "quantity": "50",
+          "price": 4700,
+          "unit": "kg",
+          "net": 235000,
+          "tax": 11750
+        },
+        {
+          "code": "AM-213",
+          "quantity": "30",
+          "price": 10000,
+          "unit": "kg",
+          "net": 300000,
+          "tax": 15000
+        }
+      ],
+      "tax": 84250,
+      "total": 1769250
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Basmati rice",
+        "itemId": "sim-2-0",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 7800,
+        "rate": 500
+      },
+      {
+        "name": "Wheat flour",
+        "itemId": "sim-2-1",
+        "unit": "kg",
+        "quantity": "80",
+        "price": 6800,
+        "rate": 500
+      },
+      {
+        "name": "Toor dal",
+        "itemId": "sim-2-2",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 6200,
+        "rate": 500
+      },
+      {
+        "name": "Chickpeas",
+        "itemId": "sim-2-3",
+        "unit": "kg",
+        "quantity": "30",
+        "price": 11500,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-2-0",
+        "code": "GG-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-1",
+        "code": "GG-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-2",
+        "code": "GG-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-3",
+        "code": "GG-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-2-0",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-1",
+        "received": "80",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-2",
+        "received": "50",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-3",
+        "received": "30",
+        "damaged": "0"
+      }
+    ],
+    "expected": [],
+    "doc": {
+      "supplier": "Golden Grain Traders",
+      "number": "INV-4835",
+      "currency": "INR",
+      "date": "2026-03-06",
+      "lines": [
+        {
+          "code": "GG-210",
+          "quantity": "100",
+          "price": 7800,
+          "unit": "kg",
+          "net": 780000,
+          "tax": 39000
+        },
+        {
+          "code": "GG-211",
+          "quantity": "80",
+          "price": 6800,
+          "unit": "kg",
+          "net": 544000,
+          "tax": 27200
+        },
+        {
+          "code": "GG-212",
+          "quantity": "50",
+          "price": 6200,
+          "unit": "kg",
+          "net": 310000,
+          "tax": 15500
+        },
+        {
+          "code": "GG-213",
+          "quantity": "30",
+          "price": 11500,
+          "unit": "kg",
+          "net": 345000,
+          "tax": 17250
+        }
+      ],
+      "tax": 98950,
+      "total": 2077950
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Turmeric powder",
+        "itemId": "sim-3-0",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 9300,
+        "rate": 500
+      },
+      {
+        "name": "Chilli powder",
+        "itemId": "sim-3-1",
+        "unit": "kg",
+        "quantity": "80",
+        "price": 8300,
+        "rate": 500
+      },
+      {
+        "name": "Coriander seeds",
+        "itemId": "sim-3-2",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 7700,
+        "rate": 500
+      },
+      {
+        "name": "Black pepper",
+        "itemId": "sim-3-3",
+        "unit": "kg",
+        "quantity": "30",
+        "price": 13000,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-3-0",
+        "code": "MS-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-1",
+        "code": "MS-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-2",
+        "code": "MS-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-3",
+        "code": "MS-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-3-0",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-1",
+        "received": "80",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-2",
+        "received": "50",
+        "damaged": "6"
+      },
+      {
+        "itemId": "sim-3-3",
+        "received": "30",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Short delivery",
+      "Damaged",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Malabar Spices",
+      "number": "INV-4842",
+      "currency": "INR",
+      "date": "2026-03-07",
+      "lines": [
+        {
+          "code": "MS-210",
+          "quantity": "100",
+          "price": 9300,
+          "unit": "kg",
+          "net": 930000,
+          "tax": 46500
+        },
+        {
+          "code": "MS-211",
+          "quantity": "80",
+          "price": 8300,
+          "unit": "kg",
+          "net": 664000,
+          "tax": 33200
+        },
+        {
+          "code": "MS-212",
+          "quantity": "50",
+          "price": 7700,
+          "unit": "kg",
+          "net": 385000,
+          "tax": 19250
+        },
+        {
+          "code": "MS-213",
+          "quantity": "30",
+          "price": 13000,
+          "unit": "kg",
+          "net": 390000,
+          "tax": 19500
+        }
+      ],
+      "tax": 118450,
+      "total": 2487450
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "King prawns",
+        "itemId": "sim-4-0",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 10800,
+        "rate": 500
+      },
+      {
+        "name": "Pomfret",
+        "itemId": "sim-4-1",
+        "unit": "kg",
+        "quantity": "80",
+        "price": 9800,
+        "rate": 500
+      },
+      {
+        "name": "Seer fish",
+        "itemId": "sim-4-2",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 9200,
+        "rate": 500
+      },
+      {
+        "name": "Squid",
+        "itemId": "sim-4-3",
+        "unit": "kg",
+        "quantity": "30",
+        "price": 14500,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-4-0",
+        "code": "CF-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-1",
+        "code": "CF-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-2",
+        "code": "CF-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-3",
+        "code": "CF-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-4-0",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-1",
+        "received": "80",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-2",
+        "received": "50",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-3",
+        "received": "30",
+        "damaged": "0"
+      }
+    ],
+    "expected": [],
+    "doc": {
+      "supplier": "Coastal Fisheries",
+      "number": "INV-4849",
+      "currency": "INR",
+      "date": "2026-03-08",
+      "lines": [
+        {
+          "code": "CF-210",
+          "quantity": "100",
+          "price": 10800,
+          "unit": "kg",
+          "net": 1080000,
+          "tax": 54000
+        },
+        {
+          "code": "CF-211",
+          "quantity": "80",
+          "price": 9800,
+          "unit": "kg",
+          "net": 784000,
+          "tax": 39200
+        },
+        {
+          "code": "CF-212",
+          "quantity": "50",
+          "price": 9200,
+          "unit": "kg",
+          "net": 460000,
+          "tax": 23000
+        },
+        {
+          "code": "CF-213",
+          "quantity": "30",
+          "price": 14500,
+          "unit": "kg",
+          "net": 435000,
+          "tax": 21750
+        }
+      ],
+      "tax": 137950,
+      "total": 2896950
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sourdough bread",
+        "itemId": "sim-5-0",
+        "unit": "pack",
+        "quantity": "100",
+        "price": 12300,
+        "rate": 500
+      },
+      {
+        "name": "Burger buns",
+        "itemId": "sim-5-1",
+        "unit": "pack",
+        "quantity": "80",
+        "price": 11300,
+        "rate": 500
+      },
+      {
+        "name": "Pita bread",
+        "itemId": "sim-5-2",
+        "unit": "pack",
+        "quantity": "50",
+        "price": 10700,
+        "rate": 500
+      },
+      {
+        "name": "Puff pastry",
+        "itemId": "sim-5-3",
+        "unit": "pack",
+        "quantity": "30",
+        "price": 16000,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-5-0",
+        "code": "SF-210",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-1",
+        "code": "SF-211",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-2",
+        "code": "SF-212",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-3",
+        "code": "SF-213",
+        "pack": "1",
+        "unit": "pack"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-5-0",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-1",
+        "received": "80",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-2",
+        "received": "50",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-3",
+        "received": "30",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Unit mismatch"
+    ],
+    "doc": {
+      "supplier": "Sunrise Foods",
+      "number": "INV-4856",
+      "currency": "INR",
+      "date": "2026-03-09",
+      "lines": [
+        {
+          "code": "SF-210",
+          "quantity": "100",
+          "price": 12300,
+          "unit": "pack",
+          "net": 1230000,
+          "tax": 61500
+        },
+        {
+          "code": "SF-211",
+          "quantity": "80",
+          "price": 11300,
+          "unit": "pack",
+          "net": 904000,
+          "tax": 45200
+        },
+        {
+          "code": "SF-212",
+          "quantity": "50",
+          "price": 10700,
+          "unit": "box",
+          "net": 535000,
+          "tax": 26750
+        },
+        {
+          "code": "SF-213",
+          "quantity": "30",
+          "price": 16000,
+          "unit": "pack",
+          "net": 480000,
+          "tax": 24000
+        }
+      ],
+      "tax": 157450,
+      "total": 3306450
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Royal apples",
+        "itemId": "sim-6-0",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 13800,
+        "rate": 500
+      },
+      {
+        "name": "Bananas",
+        "itemId": "sim-6-1",
+        "unit": "kg",
+        "quantity": "80",
+        "price": 12800,
+        "rate": 500
+      },
+      {
+        "name": "Oranges",
+        "itemId": "sim-6-2",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 12200,
+        "rate": 500
+      },
+      {
+        "name": "Pineapple",
+        "itemId": "sim-6-3",
+        "unit": "kg",
+        "quantity": "30",
+        "price": 17500,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-6-0",
+        "code": "FB-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-1",
+        "code": "FB-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-2",
+        "code": "FB-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-3",
+        "code": "FB-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-6-0",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-1",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-2",
+        "received": "50",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-3",
+        "received": "30",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Over-delivery"
+    ],
+    "doc": {
+      "supplier": "Fresh Basket",
+      "number": "INV-4863",
+      "currency": "INR",
+      "date": "2026-03-10",
+      "lines": [
+        {
+          "code": "FB-210",
+          "quantity": "100",
+          "price": 13800,
+          "unit": "kg",
+          "net": 1380000,
+          "tax": 69000
+        },
+        {
+          "code": "FB-211",
+          "quantity": "80",
+          "price": 12800,
+          "unit": "kg",
+          "net": 1024000,
+          "tax": 51200
+        },
+        {
+          "code": "FB-212",
+          "quantity": "50",
+          "price": 12200,
+          "unit": "kg",
+          "net": 610000,
+          "tax": 30500
+        },
+        {
+          "code": "FB-213",
+          "quantity": "30",
+          "price": 17500,
+          "unit": "kg",
+          "net": 525000,
+          "tax": 26250
+        }
+      ],
+      "tax": 176950,
+      "total": 3715950
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sunflower oil",
+        "itemId": "sim-7-0",
+        "unit": "L",
+        "quantity": "100",
+        "price": 15300,
+        "rate": 500
+      },
+      {
+        "name": "Mustard oil",
+        "itemId": "sim-7-1",
+        "unit": "L",
+        "quantity": "80",
+        "price": 14300,
+        "rate": 500
+      },
+      {
+        "name": "Coconut oil",
+        "itemId": "sim-7-2",
+        "unit": "L",
+        "quantity": "50",
+        "price": 13700,
+        "rate": 500
+      },
+      {
+        "name": "Groundnut oil",
+        "itemId": "sim-7-3",
+        "unit": "L",
+        "quantity": "30",
+        "price": 19000,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-7-0",
+        "code": "HO-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-1",
+        "code": "HO-211",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-2",
+        "code": "HO-212",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-3",
+        "code": "HO-213",
+        "pack": "1",
+        "unit": "L"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-7-0",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-1",
+        "received": "80",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-2",
+        "received": "50",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-3",
+        "received": "30",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Unordered item"
+    ],
+    "doc": {
+      "supplier": "Harvest Oils",
+      "number": "INV-4870",
+      "currency": "INR",
+      "date": "2026-03-11",
+      "lines": [
+        {
+          "code": "HO-210",
+          "quantity": "100",
+          "price": 15300,
+          "unit": "L",
+          "net": 1530000,
+          "tax": 76500
+        },
+        {
+          "code": "HO-211",
+          "quantity": "80",
+          "price": 14300,
+          "unit": "L",
+          "net": 1144000,
+          "tax": 57200
+        },
+        {
+          "code": "HO-212",
+          "quantity": "50",
+          "price": 13700,
+          "unit": "L",
+          "net": 685000,
+          "tax": 34250
+        },
+        {
+          "code": "NEW-018",
+          "quantity": "30",
+          "price": 19000,
+          "unit": "L",
+          "net": 570000,
+          "tax": 28500
+        }
+      ],
+      "tax": 196450,
+      "total": 4125450
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Tomatoes",
+        "itemId": "sim-0-0",
+        "unit": "kg",
+        "quantity": "105",
+        "price": 6400,
+        "rate": 500
+      },
+      {
+        "name": "Red onions",
+        "itemId": "sim-0-1",
+        "unit": "kg",
+        "quantity": "85",
+        "price": 5400,
+        "rate": 500
+      },
+      {
+        "name": "Potatoes",
+        "itemId": "sim-0-2",
+        "unit": "kg",
+        "quantity": "55",
+        "price": 4800,
+        "rate": 500
+      },
+      {
+        "name": "Green capsicum",
+        "itemId": "sim-0-3",
+        "unit": "kg",
+        "quantity": "35",
+        "price": 10100,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-0-0",
+        "code": "GV-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-1",
+        "code": "GV-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-2",
+        "code": "GV-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-3",
+        "code": "GV-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [],
+    "expected": [
+      "No delivery yet",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Green Valley Farms",
+      "number": "INV-4877",
+      "currency": "INR",
+      "date": "2026-03-12",
+      "lines": [
+        {
+          "code": "GV-210",
+          "quantity": "105",
+          "price": 6400,
+          "unit": "kg",
+          "net": 672000,
+          "tax": 33600
+        },
+        {
+          "code": "GV-211",
+          "quantity": "85",
+          "price": 5400,
+          "unit": "kg",
+          "net": 459000,
+          "tax": 22950
+        },
+        {
+          "code": "GV-212",
+          "quantity": "55",
+          "price": 4800,
+          "unit": "kg",
+          "net": 264000,
+          "tax": 13200
+        },
+        {
+          "code": "GV-213",
+          "quantity": "35",
+          "price": 10100,
+          "unit": "kg",
+          "net": 353500,
+          "tax": 17675
+        }
+      ],
+      "tax": 87425,
+      "total": 1835925
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Full cream milk",
+        "itemId": "sim-1-0",
+        "unit": "L",
+        "quantity": "105",
+        "price": 7900,
+        "rate": 500
+      },
+      {
+        "name": "Paneer",
+        "itemId": "sim-1-1",
+        "unit": "kg",
+        "quantity": "85",
+        "price": 6900,
+        "rate": 500
+      },
+      {
+        "name": "Butter",
+        "itemId": "sim-1-2",
+        "unit": "kg",
+        "quantity": "55",
+        "price": 6300,
+        "rate": 500
+      },
+      {
+        "name": "Fresh curd",
+        "itemId": "sim-1-3",
+        "unit": "kg",
+        "quantity": "35",
+        "price": 11600,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-1-0",
+        "code": "AM-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-1-1",
+        "code": "AM-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-2",
+        "code": "AM-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-3",
+        "code": "AM-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-1-0",
+        "received": "105",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-1",
+        "received": "85",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-2",
+        "received": "55",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-3",
+        "received": "35",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Tax difference",
+      "Arithmetic error"
+    ],
+    "doc": {
+      "supplier": "Amul Dairy",
+      "number": "INV-4884",
+      "currency": "INR",
+      "date": "2026-03-13",
+      "lines": [
+        {
+          "code": "AM-210",
+          "quantity": "105",
+          "price": 7900,
+          "unit": "L",
+          "net": 829500,
+          "tax": 41475
+        },
+        {
+          "code": "AM-211",
+          "quantity": "85",
+          "price": 6900,
+          "unit": "kg",
+          "net": 586500,
+          "tax": 29325
+        },
+        {
+          "code": "AM-212",
+          "quantity": "55",
+          "price": 6300,
+          "unit": "kg",
+          "net": 346500,
+          "tax": 17325
+        },
+        {
+          "code": "AM-213",
+          "quantity": "35",
+          "price": 11600,
+          "unit": "kg",
+          "net": 406000,
+          "tax": 20300
+        }
+      ],
+      "tax": 108625,
+      "total": 2277125
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Basmati rice",
+        "itemId": "sim-2-0",
+        "unit": "kg",
+        "quantity": "105",
+        "price": 9400,
+        "rate": 500
+      },
+      {
+        "name": "Wheat flour",
+        "itemId": "sim-2-1",
+        "unit": "kg",
+        "quantity": "85",
+        "price": 8400,
+        "rate": 500
+      },
+      {
+        "name": "Toor dal",
+        "itemId": "sim-2-2",
+        "unit": "kg",
+        "quantity": "55",
+        "price": 7800,
+        "rate": 500
+      },
+      {
+        "name": "Chickpeas",
+        "itemId": "sim-2-3",
+        "unit": "kg",
+        "quantity": "35",
+        "price": 13100,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-2-0",
+        "code": "GG-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-1",
+        "code": "GG-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-2",
+        "code": "GG-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-3",
+        "code": "GG-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-2-0",
+        "received": "85",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-1",
+        "received": "85",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-2",
+        "received": "55",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-3",
+        "received": "35",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Short delivery",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Golden Grain Traders",
+      "number": "INV-4891",
+      "currency": "INR",
+      "date": "2026-03-14",
+      "lines": [
+        {
+          "code": "GG-210",
+          "quantity": "105",
+          "price": 9400,
+          "unit": "kg",
+          "net": 987000,
+          "tax": 49350
+        },
+        {
+          "code": "GG-211",
+          "quantity": "85",
+          "price": 8400,
+          "unit": "kg",
+          "net": 714000,
+          "tax": 35700
+        },
+        {
+          "code": "GG-212",
+          "quantity": "55",
+          "price": 7800,
+          "unit": "kg",
+          "net": 429000,
+          "tax": 21450
+        },
+        {
+          "code": "GG-213",
+          "quantity": "35",
+          "price": 13100,
+          "unit": "kg",
+          "net": 458500,
+          "tax": 22925
+        }
+      ],
+      "tax": 129425,
+      "total": 2717925
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Turmeric powder",
+        "itemId": "sim-3-0",
+        "unit": "kg",
+        "quantity": "105",
+        "price": 10900,
+        "rate": 500
+      },
+      {
+        "name": "Chilli powder",
+        "itemId": "sim-3-1",
+        "unit": "kg",
+        "quantity": "85",
+        "price": 9900,
+        "rate": 500
+      },
+      {
+        "name": "Coriander seeds",
+        "itemId": "sim-3-2",
+        "unit": "kg",
+        "quantity": "55",
+        "price": 9300,
+        "rate": 500
+      },
+      {
+        "name": "Black pepper",
+        "itemId": "sim-3-3",
+        "unit": "kg",
+        "quantity": "35",
+        "price": 14600,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-3-0",
+        "code": "MS-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-1",
+        "code": "MS-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-2",
+        "code": "MS-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-3",
+        "code": "MS-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-3-0",
+        "received": "105",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-1",
+        "received": "85",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-2",
+        "received": "55",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-3",
+        "received": "35",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Price difference"
+    ],
+    "doc": {
+      "supplier": "Malabar Spices",
+      "number": "INV-4898",
+      "currency": "INR",
+      "date": "2026-03-15",
+      "lines": [
+        {
+          "code": "MS-210",
+          "quantity": "105",
+          "price": 10900,
+          "unit": "kg",
+          "net": 1144500,
+          "tax": 57225
+        },
+        {
+          "code": "MS-211",
+          "quantity": "85",
+          "price": 11100,
+          "unit": "kg",
+          "net": 943500,
+          "tax": 47175
+        },
+        {
+          "code": "MS-212",
+          "quantity": "55",
+          "price": 9300,
+          "unit": "kg",
+          "net": 511500,
+          "tax": 25575
+        },
+        {
+          "code": "MS-213",
+          "quantity": "35",
+          "price": 14600,
+          "unit": "kg",
+          "net": 511000,
+          "tax": 25550
+        }
+      ],
+      "tax": 155525,
+      "total": 3266025
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "King prawns",
+        "itemId": "sim-4-0",
+        "unit": "kg",
+        "quantity": "105",
+        "price": 12400,
+        "rate": 500
+      },
+      {
+        "name": "Pomfret",
+        "itemId": "sim-4-1",
+        "unit": "kg",
+        "quantity": "85",
+        "price": 11400,
+        "rate": 500
+      },
+      {
+        "name": "Seer fish",
+        "itemId": "sim-4-2",
+        "unit": "kg",
+        "quantity": "55",
+        "price": 10800,
+        "rate": 500
+      },
+      {
+        "name": "Squid",
+        "itemId": "sim-4-3",
+        "unit": "kg",
+        "quantity": "35",
+        "price": 16100,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-4-0",
+        "code": "CF-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-1",
+        "code": "CF-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-2",
+        "code": "CF-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-3",
+        "code": "CF-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-4-0",
+        "received": "105",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-1",
+        "received": "85",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-2",
+        "received": "55",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-3",
+        "received": "35",
+        "damaged": "0"
+      }
+    ],
+    "expected": [],
+    "doc": {
+      "supplier": "Coastal Fisheries",
+      "number": "INV-4905",
+      "currency": "INR",
+      "date": "2026-03-16",
+      "lines": [
+        {
+          "code": "CF-210",
+          "quantity": "105",
+          "price": 12400,
+          "unit": "kg",
+          "net": 1302000,
+          "tax": 65100
+        },
+        {
+          "code": "CF-211",
+          "quantity": "85",
+          "price": 11400,
+          "unit": "kg",
+          "net": 969000,
+          "tax": 48450
+        },
+        {
+          "code": "CF-212",
+          "quantity": "55",
+          "price": 10800,
+          "unit": "kg",
+          "net": 594000,
+          "tax": 29700
+        },
+        {
+          "code": "CF-213",
+          "quantity": "35",
+          "price": 16100,
+          "unit": "kg",
+          "net": 563500,
+          "tax": 28175
+        }
+      ],
+      "tax": 171425,
+      "total": 3599925
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sourdough bread",
+        "itemId": "sim-5-0",
+        "unit": "pack",
+        "quantity": "105",
+        "price": 13900,
+        "rate": 500
+      },
+      {
+        "name": "Burger buns",
+        "itemId": "sim-5-1",
+        "unit": "pack",
+        "quantity": "85",
+        "price": 12900,
+        "rate": 500
+      },
+      {
+        "name": "Pita bread",
+        "itemId": "sim-5-2",
+        "unit": "pack",
+        "quantity": "55",
+        "price": 12300,
+        "rate": 500
+      },
+      {
+        "name": "Puff pastry",
+        "itemId": "sim-5-3",
+        "unit": "pack",
+        "quantity": "35",
+        "price": 17600,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-5-0",
+        "code": "SF-210",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-1",
+        "code": "SF-211",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-2",
+        "code": "SF-212",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-3",
+        "code": "SF-213",
+        "pack": "1",
+        "unit": "pack"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-5-0",
+        "received": "105",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-1",
+        "received": "85",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-2",
+        "received": "55",
+        "damaged": "6"
+      },
+      {
+        "itemId": "sim-5-3",
+        "received": "35",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Short delivery",
+      "Damaged",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Sunrise Foods",
+      "number": "INV-4912",
+      "currency": "INR",
+      "date": "2026-03-17",
+      "lines": [
+        {
+          "code": "SF-210",
+          "quantity": "105",
+          "price": 13900,
+          "unit": "pack",
+          "net": 1459500,
+          "tax": 72975
+        },
+        {
+          "code": "SF-211",
+          "quantity": "85",
+          "price": 12900,
+          "unit": "pack",
+          "net": 1096500,
+          "tax": 54825
+        },
+        {
+          "code": "SF-212",
+          "quantity": "55",
+          "price": 12300,
+          "unit": "pack",
+          "net": 676500,
+          "tax": 33825
+        },
+        {
+          "code": "SF-213",
+          "quantity": "35",
+          "price": 17600,
+          "unit": "pack",
+          "net": 616000,
+          "tax": 30800
+        }
+      ],
+      "tax": 192425,
+      "total": 4040925
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Royal apples",
+        "itemId": "sim-6-0",
+        "unit": "kg",
+        "quantity": "105",
+        "price": 15400,
+        "rate": 500
+      },
+      {
+        "name": "Bananas",
+        "itemId": "sim-6-1",
+        "unit": "kg",
+        "quantity": "85",
+        "price": 14400,
+        "rate": 500
+      },
+      {
+        "name": "Oranges",
+        "itemId": "sim-6-2",
+        "unit": "kg",
+        "quantity": "55",
+        "price": 13800,
+        "rate": 500
+      },
+      {
+        "name": "Pineapple",
+        "itemId": "sim-6-3",
+        "unit": "kg",
+        "quantity": "35",
+        "price": 19100,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-6-0",
+        "code": "FB-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-1",
+        "code": "FB-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-2",
+        "code": "FB-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-3",
+        "code": "FB-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-6-0",
+        "received": "105",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-1",
+        "received": "85",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-2",
+        "received": "55",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-3",
+        "received": "35",
+        "damaged": "0"
+      }
+    ],
+    "expected": [],
+    "doc": {
+      "supplier": "Fresh Basket",
+      "number": "INV-4919",
+      "currency": "INR",
+      "date": "2026-03-18",
+      "lines": [
+        {
+          "code": "FB-210",
+          "quantity": "105",
+          "price": 15400,
+          "unit": "kg",
+          "net": 1617000,
+          "tax": 80850
+        },
+        {
+          "code": "FB-211",
+          "quantity": "85",
+          "price": 14400,
+          "unit": "kg",
+          "net": 1224000,
+          "tax": 61200
+        },
+        {
+          "code": "FB-212",
+          "quantity": "55",
+          "price": 13800,
+          "unit": "kg",
+          "net": 759000,
+          "tax": 37950
+        },
+        {
+          "code": "FB-213",
+          "quantity": "35",
+          "price": 19100,
+          "unit": "kg",
+          "net": 668500,
+          "tax": 33425
+        }
+      ],
+      "tax": 213425,
+      "total": 4481925
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sunflower oil",
+        "itemId": "sim-7-0",
+        "unit": "L",
+        "quantity": "105",
+        "price": 16900,
+        "rate": 500
+      },
+      {
+        "name": "Mustard oil",
+        "itemId": "sim-7-1",
+        "unit": "L",
+        "quantity": "85",
+        "price": 15900,
+        "rate": 500
+      },
+      {
+        "name": "Coconut oil",
+        "itemId": "sim-7-2",
+        "unit": "L",
+        "quantity": "55",
+        "price": 15300,
+        "rate": 500
+      },
+      {
+        "name": "Groundnut oil",
+        "itemId": "sim-7-3",
+        "unit": "L",
+        "quantity": "35",
+        "price": 20600,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-7-0",
+        "code": "HO-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-1",
+        "code": "HO-211",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-2",
+        "code": "HO-212",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-3",
+        "code": "HO-213",
+        "pack": "1",
+        "unit": "L"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-7-0",
+        "received": "105",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-1",
+        "received": "85",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-2",
+        "received": "55",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-3",
+        "received": "35",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Unit mismatch"
+    ],
+    "doc": {
+      "supplier": "Harvest Oils",
+      "number": "INV-4926",
+      "currency": "INR",
+      "date": "2026-03-19",
+      "lines": [
+        {
+          "code": "HO-210",
+          "quantity": "105",
+          "price": 16900,
+          "unit": "L",
+          "net": 1774500,
+          "tax": 88725
+        },
+        {
+          "code": "HO-211",
+          "quantity": "85",
+          "price": 15900,
+          "unit": "L",
+          "net": 1351500,
+          "tax": 67575
+        },
+        {
+          "code": "HO-212",
+          "quantity": "55",
+          "price": 15300,
+          "unit": "box",
+          "net": 841500,
+          "tax": 42075
+        },
+        {
+          "code": "HO-213",
+          "quantity": "35",
+          "price": 20600,
+          "unit": "L",
+          "net": 721000,
+          "tax": 36050
+        }
+      ],
+      "tax": 234425,
+      "total": 4922925
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Tomatoes",
+        "itemId": "sim-0-0",
+        "unit": "kg",
+        "quantity": "110",
+        "price": 8000,
+        "rate": 500
+      },
+      {
+        "name": "Red onions",
+        "itemId": "sim-0-1",
+        "unit": "kg",
+        "quantity": "90",
+        "price": 7000,
+        "rate": 500
+      },
+      {
+        "name": "Potatoes",
+        "itemId": "sim-0-2",
+        "unit": "kg",
+        "quantity": "60",
+        "price": 6400,
+        "rate": 500
+      },
+      {
+        "name": "Green capsicum",
+        "itemId": "sim-0-3",
+        "unit": "kg",
+        "quantity": "40",
+        "price": 11700,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-0-0",
+        "code": "GV-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-1",
+        "code": "GV-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-2",
+        "code": "GV-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-3",
+        "code": "GV-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-0-0",
+        "received": "110",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-1",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-2",
+        "received": "60",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-3",
+        "received": "40",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Over-delivery"
+    ],
+    "doc": {
+      "supplier": "Green Valley Farms",
+      "number": "INV-4933",
+      "currency": "INR",
+      "date": "2026-03-20",
+      "lines": [
+        {
+          "code": "GV-210",
+          "quantity": "110",
+          "price": 8000,
+          "unit": "kg",
+          "net": 880000,
+          "tax": 44000
+        },
+        {
+          "code": "GV-211",
+          "quantity": "90",
+          "price": 7000,
+          "unit": "kg",
+          "net": 630000,
+          "tax": 31500
+        },
+        {
+          "code": "GV-212",
+          "quantity": "60",
+          "price": 6400,
+          "unit": "kg",
+          "net": 384000,
+          "tax": 19200
+        },
+        {
+          "code": "GV-213",
+          "quantity": "40",
+          "price": 11700,
+          "unit": "kg",
+          "net": 468000,
+          "tax": 23400
+        }
+      ],
+      "tax": 118100,
+      "total": 2480100
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Full cream milk",
+        "itemId": "sim-1-0",
+        "unit": "L",
+        "quantity": "110",
+        "price": 9500,
+        "rate": 500
+      },
+      {
+        "name": "Paneer",
+        "itemId": "sim-1-1",
+        "unit": "kg",
+        "quantity": "90",
+        "price": 8500,
+        "rate": 500
+      },
+      {
+        "name": "Butter",
+        "itemId": "sim-1-2",
+        "unit": "kg",
+        "quantity": "60",
+        "price": 7900,
+        "rate": 500
+      },
+      {
+        "name": "Fresh curd",
+        "itemId": "sim-1-3",
+        "unit": "kg",
+        "quantity": "40",
+        "price": 13200,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-1-0",
+        "code": "AM-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-1-1",
+        "code": "AM-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-2",
+        "code": "AM-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-3",
+        "code": "AM-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-1-0",
+        "received": "110",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-1",
+        "received": "90",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-2",
+        "received": "60",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-3",
+        "received": "40",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Unordered item"
+    ],
+    "doc": {
+      "supplier": "Amul Dairy",
+      "number": "INV-4940",
+      "currency": "INR",
+      "date": "2026-03-21",
+      "lines": [
+        {
+          "code": "AM-210",
+          "quantity": "110",
+          "price": 9500,
+          "unit": "L",
+          "net": 1045000,
+          "tax": 52250
+        },
+        {
+          "code": "AM-211",
+          "quantity": "90",
+          "price": 8500,
+          "unit": "kg",
+          "net": 765000,
+          "tax": 38250
+        },
+        {
+          "code": "AM-212",
+          "quantity": "60",
+          "price": 7900,
+          "unit": "kg",
+          "net": 474000,
+          "tax": 23700
+        },
+        {
+          "code": "NEW-018",
+          "quantity": "40",
+          "price": 13200,
+          "unit": "kg",
+          "net": 528000,
+          "tax": 26400
+        }
+      ],
+      "tax": 140600,
+      "total": 2952600
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Basmati rice",
+        "itemId": "sim-2-0",
+        "unit": "kg",
+        "quantity": "110",
+        "price": 11000,
+        "rate": 500
+      },
+      {
+        "name": "Wheat flour",
+        "itemId": "sim-2-1",
+        "unit": "kg",
+        "quantity": "90",
+        "price": 10000,
+        "rate": 500
+      },
+      {
+        "name": "Toor dal",
+        "itemId": "sim-2-2",
+        "unit": "kg",
+        "quantity": "60",
+        "price": 9400,
+        "rate": 500
+      },
+      {
+        "name": "Chickpeas",
+        "itemId": "sim-2-3",
+        "unit": "kg",
+        "quantity": "40",
+        "price": 14700,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-2-0",
+        "code": "GG-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-1",
+        "code": "GG-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-2",
+        "code": "GG-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-3",
+        "code": "GG-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [],
+    "expected": [
+      "No delivery yet",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Golden Grain Traders",
+      "number": "INV-4947",
+      "currency": "INR",
+      "date": "2026-03-22",
+      "lines": [
+        {
+          "code": "GG-210",
+          "quantity": "110",
+          "price": 11000,
+          "unit": "kg",
+          "net": 1210000,
+          "tax": 60500
+        },
+        {
+          "code": "GG-211",
+          "quantity": "90",
+          "price": 10000,
+          "unit": "kg",
+          "net": 900000,
+          "tax": 45000
+        },
+        {
+          "code": "GG-212",
+          "quantity": "60",
+          "price": 9400,
+          "unit": "kg",
+          "net": 564000,
+          "tax": 28200
+        },
+        {
+          "code": "GG-213",
+          "quantity": "40",
+          "price": 14700,
+          "unit": "kg",
+          "net": 588000,
+          "tax": 29400
+        }
+      ],
+      "tax": 163100,
+      "total": 3425100
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Turmeric powder",
+        "itemId": "sim-3-0",
+        "unit": "kg",
+        "quantity": "110",
+        "price": 12500,
+        "rate": 500
+      },
+      {
+        "name": "Chilli powder",
+        "itemId": "sim-3-1",
+        "unit": "kg",
+        "quantity": "90",
+        "price": 11500,
+        "rate": 500
+      },
+      {
+        "name": "Coriander seeds",
+        "itemId": "sim-3-2",
+        "unit": "kg",
+        "quantity": "60",
+        "price": 10900,
+        "rate": 500
+      },
+      {
+        "name": "Black pepper",
+        "itemId": "sim-3-3",
+        "unit": "kg",
+        "quantity": "40",
+        "price": 16200,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-3-0",
+        "code": "MS-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-1",
+        "code": "MS-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-2",
+        "code": "MS-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-3",
+        "code": "MS-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-3-0",
+        "received": "110",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-1",
+        "received": "90",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-2",
+        "received": "60",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-3",
+        "received": "40",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Tax difference",
+      "Arithmetic error"
+    ],
+    "doc": {
+      "supplier": "Malabar Spices",
+      "number": "INV-4954",
+      "currency": "INR",
+      "date": "2026-03-23",
+      "lines": [
+        {
+          "code": "MS-210",
+          "quantity": "110",
+          "price": 12500,
+          "unit": "kg",
+          "net": 1375000,
+          "tax": 68750
+        },
+        {
+          "code": "MS-211",
+          "quantity": "90",
+          "price": 11500,
+          "unit": "kg",
+          "net": 1035000,
+          "tax": 51750
+        },
+        {
+          "code": "MS-212",
+          "quantity": "60",
+          "price": 10900,
+          "unit": "kg",
+          "net": 654000,
+          "tax": 32700
+        },
+        {
+          "code": "MS-213",
+          "quantity": "40",
+          "price": 16200,
+          "unit": "kg",
+          "net": 648000,
+          "tax": 32400
+        }
+      ],
+      "tax": 185800,
+      "total": 3897800
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "King prawns",
+        "itemId": "sim-4-0",
+        "unit": "kg",
+        "quantity": "110",
+        "price": 14000,
+        "rate": 500
+      },
+      {
+        "name": "Pomfret",
+        "itemId": "sim-4-1",
+        "unit": "kg",
+        "quantity": "90",
+        "price": 13000,
+        "rate": 500
+      },
+      {
+        "name": "Seer fish",
+        "itemId": "sim-4-2",
+        "unit": "kg",
+        "quantity": "60",
+        "price": 12400,
+        "rate": 500
+      },
+      {
+        "name": "Squid",
+        "itemId": "sim-4-3",
+        "unit": "kg",
+        "quantity": "40",
+        "price": 17700,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-4-0",
+        "code": "CF-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-1",
+        "code": "CF-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-2",
+        "code": "CF-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-3",
+        "code": "CF-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-4-0",
+        "received": "90",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-1",
+        "received": "90",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-2",
+        "received": "60",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-3",
+        "received": "40",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Short delivery",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Coastal Fisheries",
+      "number": "INV-4961",
+      "currency": "INR",
+      "date": "2026-03-24",
+      "lines": [
+        {
+          "code": "CF-210",
+          "quantity": "110",
+          "price": 14000,
+          "unit": "kg",
+          "net": 1540000,
+          "tax": 77000
+        },
+        {
+          "code": "CF-211",
+          "quantity": "90",
+          "price": 13000,
+          "unit": "kg",
+          "net": 1170000,
+          "tax": 58500
+        },
+        {
+          "code": "CF-212",
+          "quantity": "60",
+          "price": 12400,
+          "unit": "kg",
+          "net": 744000,
+          "tax": 37200
+        },
+        {
+          "code": "CF-213",
+          "quantity": "40",
+          "price": 17700,
+          "unit": "kg",
+          "net": 708000,
+          "tax": 35400
+        }
+      ],
+      "tax": 208100,
+      "total": 4370100
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sourdough bread",
+        "itemId": "sim-5-0",
+        "unit": "pack",
+        "quantity": "110",
+        "price": 15500,
+        "rate": 500
+      },
+      {
+        "name": "Burger buns",
+        "itemId": "sim-5-1",
+        "unit": "pack",
+        "quantity": "90",
+        "price": 14500,
+        "rate": 500
+      },
+      {
+        "name": "Pita bread",
+        "itemId": "sim-5-2",
+        "unit": "pack",
+        "quantity": "60",
+        "price": 13900,
+        "rate": 500
+      },
+      {
+        "name": "Puff pastry",
+        "itemId": "sim-5-3",
+        "unit": "pack",
+        "quantity": "40",
+        "price": 19200,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-5-0",
+        "code": "SF-210",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-1",
+        "code": "SF-211",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-2",
+        "code": "SF-212",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-3",
+        "code": "SF-213",
+        "pack": "1",
+        "unit": "pack"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-5-0",
+        "received": "110",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-1",
+        "received": "90",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-2",
+        "received": "60",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-3",
+        "received": "40",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Price difference"
+    ],
+    "doc": {
+      "supplier": "Sunrise Foods",
+      "number": "INV-4968",
+      "currency": "INR",
+      "date": "2026-03-25",
+      "lines": [
+        {
+          "code": "SF-210",
+          "quantity": "110",
+          "price": 15500,
+          "unit": "pack",
+          "net": 1705000,
+          "tax": 85250
+        },
+        {
+          "code": "SF-211",
+          "quantity": "90",
+          "price": 15700,
+          "unit": "pack",
+          "net": 1413000,
+          "tax": 70650
+        },
+        {
+          "code": "SF-212",
+          "quantity": "60",
+          "price": 13900,
+          "unit": "pack",
+          "net": 834000,
+          "tax": 41700
+        },
+        {
+          "code": "SF-213",
+          "quantity": "40",
+          "price": 19200,
+          "unit": "pack",
+          "net": 768000,
+          "tax": 38400
+        }
+      ],
+      "tax": 236000,
+      "total": 4956000
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Royal apples",
+        "itemId": "sim-6-0",
+        "unit": "kg",
+        "quantity": "110",
+        "price": 17000,
+        "rate": 500
+      },
+      {
+        "name": "Bananas",
+        "itemId": "sim-6-1",
+        "unit": "kg",
+        "quantity": "90",
+        "price": 16000,
+        "rate": 500
+      },
+      {
+        "name": "Oranges",
+        "itemId": "sim-6-2",
+        "unit": "kg",
+        "quantity": "60",
+        "price": 15400,
+        "rate": 500
+      },
+      {
+        "name": "Pineapple",
+        "itemId": "sim-6-3",
+        "unit": "kg",
+        "quantity": "40",
+        "price": 20700,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-6-0",
+        "code": "FB-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-1",
+        "code": "FB-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-2",
+        "code": "FB-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-3",
+        "code": "FB-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-6-0",
+        "received": "110",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-1",
+        "received": "90",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-2",
+        "received": "60",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-3",
+        "received": "40",
+        "damaged": "0"
+      }
+    ],
+    "expected": [],
+    "doc": {
+      "supplier": "Fresh Basket",
+      "number": "INV-4975",
+      "currency": "INR",
+      "date": "2026-03-26",
+      "lines": [
+        {
+          "code": "FB-210",
+          "quantity": "110",
+          "price": 17000,
+          "unit": "kg",
+          "net": 1870000,
+          "tax": 93500
+        },
+        {
+          "code": "FB-211",
+          "quantity": "90",
+          "price": 16000,
+          "unit": "kg",
+          "net": 1440000,
+          "tax": 72000
+        },
+        {
+          "code": "FB-212",
+          "quantity": "60",
+          "price": 15400,
+          "unit": "kg",
+          "net": 924000,
+          "tax": 46200
+        },
+        {
+          "code": "FB-213",
+          "quantity": "40",
+          "price": 20700,
+          "unit": "kg",
+          "net": 828000,
+          "tax": 41400
+        }
+      ],
+      "tax": 253100,
+      "total": 5315100
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sunflower oil",
+        "itemId": "sim-7-0",
+        "unit": "L",
+        "quantity": "110",
+        "price": 18500,
+        "rate": 500
+      },
+      {
+        "name": "Mustard oil",
+        "itemId": "sim-7-1",
+        "unit": "L",
+        "quantity": "90",
+        "price": 17500,
+        "rate": 500
+      },
+      {
+        "name": "Coconut oil",
+        "itemId": "sim-7-2",
+        "unit": "L",
+        "quantity": "60",
+        "price": 16900,
+        "rate": 500
+      },
+      {
+        "name": "Groundnut oil",
+        "itemId": "sim-7-3",
+        "unit": "L",
+        "quantity": "40",
+        "price": 22200,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-7-0",
+        "code": "HO-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-1",
+        "code": "HO-211",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-2",
+        "code": "HO-212",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-3",
+        "code": "HO-213",
+        "pack": "1",
+        "unit": "L"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-7-0",
+        "received": "110",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-1",
+        "received": "90",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-2",
+        "received": "60",
+        "damaged": "6"
+      },
+      {
+        "itemId": "sim-7-3",
+        "received": "40",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Short delivery",
+      "Damaged",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Harvest Oils",
+      "number": "INV-4982",
+      "currency": "INR",
+      "date": "2026-03-27",
+      "lines": [
+        {
+          "code": "HO-210",
+          "quantity": "110",
+          "price": 18500,
+          "unit": "L",
+          "net": 2035000,
+          "tax": 101750
+        },
+        {
+          "code": "HO-211",
+          "quantity": "90",
+          "price": 17500,
+          "unit": "L",
+          "net": 1575000,
+          "tax": 78750
+        },
+        {
+          "code": "HO-212",
+          "quantity": "60",
+          "price": 16900,
+          "unit": "L",
+          "net": 1014000,
+          "tax": 50700
+        },
+        {
+          "code": "HO-213",
+          "quantity": "40",
+          "price": 22200,
+          "unit": "L",
+          "net": 888000,
+          "tax": 44400
+        }
+      ],
+      "tax": 275600,
+      "total": 5787600
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Tomatoes",
+        "itemId": "sim-0-0",
+        "unit": "kg",
+        "quantity": "115",
+        "price": 9600,
+        "rate": 500
+      },
+      {
+        "name": "Red onions",
+        "itemId": "sim-0-1",
+        "unit": "kg",
+        "quantity": "95",
+        "price": 8600,
+        "rate": 500
+      },
+      {
+        "name": "Potatoes",
+        "itemId": "sim-0-2",
+        "unit": "kg",
+        "quantity": "65",
+        "price": 8000,
+        "rate": 500
+      },
+      {
+        "name": "Green capsicum",
+        "itemId": "sim-0-3",
+        "unit": "kg",
+        "quantity": "45",
+        "price": 13300,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-0-0",
+        "code": "GV-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-1",
+        "code": "GV-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-2",
+        "code": "GV-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-3",
+        "code": "GV-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-0-0",
+        "received": "115",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-1",
+        "received": "95",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-2",
+        "received": "65",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-3",
+        "received": "45",
+        "damaged": "0"
+      }
+    ],
+    "expected": [],
+    "doc": {
+      "supplier": "Green Valley Farms",
+      "number": "INV-4989",
+      "currency": "INR",
+      "date": "2026-03-28",
+      "lines": [
+        {
+          "code": "GV-210",
+          "quantity": "115",
+          "price": 9600,
+          "unit": "kg",
+          "net": 1104000,
+          "tax": 55200
+        },
+        {
+          "code": "GV-211",
+          "quantity": "95",
+          "price": 8600,
+          "unit": "kg",
+          "net": 817000,
+          "tax": 40850
+        },
+        {
+          "code": "GV-212",
+          "quantity": "65",
+          "price": 8000,
+          "unit": "kg",
+          "net": 520000,
+          "tax": 26000
+        },
+        {
+          "code": "GV-213",
+          "quantity": "45",
+          "price": 13300,
+          "unit": "kg",
+          "net": 598500,
+          "tax": 29925
+        }
+      ],
+      "tax": 151975,
+      "total": 3191475
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Full cream milk",
+        "itemId": "sim-1-0",
+        "unit": "L",
+        "quantity": "115",
+        "price": 11100,
+        "rate": 500
+      },
+      {
+        "name": "Paneer",
+        "itemId": "sim-1-1",
+        "unit": "kg",
+        "quantity": "95",
+        "price": 10100,
+        "rate": 500
+      },
+      {
+        "name": "Butter",
+        "itemId": "sim-1-2",
+        "unit": "kg",
+        "quantity": "65",
+        "price": 9500,
+        "rate": 500
+      },
+      {
+        "name": "Fresh curd",
+        "itemId": "sim-1-3",
+        "unit": "kg",
+        "quantity": "45",
+        "price": 14800,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-1-0",
+        "code": "AM-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-1-1",
+        "code": "AM-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-2",
+        "code": "AM-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-3",
+        "code": "AM-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-1-0",
+        "received": "115",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-1",
+        "received": "95",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-2",
+        "received": "65",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-3",
+        "received": "45",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Unit mismatch"
+    ],
+    "doc": {
+      "supplier": "Amul Dairy",
+      "number": "INV-4996",
+      "currency": "INR",
+      "date": "2026-03-29",
+      "lines": [
+        {
+          "code": "AM-210",
+          "quantity": "115",
+          "price": 11100,
+          "unit": "L",
+          "net": 1276500,
+          "tax": 63825
+        },
+        {
+          "code": "AM-211",
+          "quantity": "95",
+          "price": 10100,
+          "unit": "kg",
+          "net": 959500,
+          "tax": 47975
+        },
+        {
+          "code": "AM-212",
+          "quantity": "65",
+          "price": 9500,
+          "unit": "box",
+          "net": 617500,
+          "tax": 30875
+        },
+        {
+          "code": "AM-213",
+          "quantity": "45",
+          "price": 14800,
+          "unit": "kg",
+          "net": 666000,
+          "tax": 33300
+        }
+      ],
+      "tax": 175975,
+      "total": 3695475
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Basmati rice",
+        "itemId": "sim-2-0",
+        "unit": "kg",
+        "quantity": "115",
+        "price": 12600,
+        "rate": 500
+      },
+      {
+        "name": "Wheat flour",
+        "itemId": "sim-2-1",
+        "unit": "kg",
+        "quantity": "95",
+        "price": 11600,
+        "rate": 500
+      },
+      {
+        "name": "Toor dal",
+        "itemId": "sim-2-2",
+        "unit": "kg",
+        "quantity": "65",
+        "price": 11000,
+        "rate": 500
+      },
+      {
+        "name": "Chickpeas",
+        "itemId": "sim-2-3",
+        "unit": "kg",
+        "quantity": "45",
+        "price": 16300,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-2-0",
+        "code": "GG-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-1",
+        "code": "GG-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-2",
+        "code": "GG-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-3",
+        "code": "GG-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-2-0",
+        "received": "115",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-1",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-2",
+        "received": "65",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-3",
+        "received": "45",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Over-delivery"
+    ],
+    "doc": {
+      "supplier": "Golden Grain Traders",
+      "number": "INV-5003",
+      "currency": "INR",
+      "date": "2026-03-30",
+      "lines": [
+        {
+          "code": "GG-210",
+          "quantity": "115",
+          "price": 12600,
+          "unit": "kg",
+          "net": 1449000,
+          "tax": 72450
+        },
+        {
+          "code": "GG-211",
+          "quantity": "95",
+          "price": 11600,
+          "unit": "kg",
+          "net": 1102000,
+          "tax": 55100
+        },
+        {
+          "code": "GG-212",
+          "quantity": "65",
+          "price": 11000,
+          "unit": "kg",
+          "net": 715000,
+          "tax": 35750
+        },
+        {
+          "code": "GG-213",
+          "quantity": "45",
+          "price": 16300,
+          "unit": "kg",
+          "net": 733500,
+          "tax": 36675
+        }
+      ],
+      "tax": 199975,
+      "total": 4199475
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Turmeric powder",
+        "itemId": "sim-3-0",
+        "unit": "kg",
+        "quantity": "115",
+        "price": 14100,
+        "rate": 500
+      },
+      {
+        "name": "Chilli powder",
+        "itemId": "sim-3-1",
+        "unit": "kg",
+        "quantity": "95",
+        "price": 13100,
+        "rate": 500
+      },
+      {
+        "name": "Coriander seeds",
+        "itemId": "sim-3-2",
+        "unit": "kg",
+        "quantity": "65",
+        "price": 12500,
+        "rate": 500
+      },
+      {
+        "name": "Black pepper",
+        "itemId": "sim-3-3",
+        "unit": "kg",
+        "quantity": "45",
+        "price": 17800,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-3-0",
+        "code": "MS-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-1",
+        "code": "MS-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-2",
+        "code": "MS-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-3",
+        "code": "MS-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-3-0",
+        "received": "115",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-1",
+        "received": "95",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-2",
+        "received": "65",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-3",
+        "received": "45",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Unordered item"
+    ],
+    "doc": {
+      "supplier": "Malabar Spices",
+      "number": "INV-5010",
+      "currency": "INR",
+      "date": "2026-03-31",
+      "lines": [
+        {
+          "code": "MS-210",
+          "quantity": "115",
+          "price": 14100,
+          "unit": "kg",
+          "net": 1621500,
+          "tax": 81075
+        },
+        {
+          "code": "MS-211",
+          "quantity": "95",
+          "price": 13100,
+          "unit": "kg",
+          "net": 1244500,
+          "tax": 62225
+        },
+        {
+          "code": "MS-212",
+          "quantity": "65",
+          "price": 12500,
+          "unit": "kg",
+          "net": 812500,
+          "tax": 40625
+        },
+        {
+          "code": "NEW-018",
+          "quantity": "45",
+          "price": 17800,
+          "unit": "kg",
+          "net": 801000,
+          "tax": 40050
+        }
+      ],
+      "tax": 223975,
+      "total": 4703475
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "King prawns",
+        "itemId": "sim-4-0",
+        "unit": "kg",
+        "quantity": "115",
+        "price": 15600,
+        "rate": 500
+      },
+      {
+        "name": "Pomfret",
+        "itemId": "sim-4-1",
+        "unit": "kg",
+        "quantity": "95",
+        "price": 14600,
+        "rate": 500
+      },
+      {
+        "name": "Seer fish",
+        "itemId": "sim-4-2",
+        "unit": "kg",
+        "quantity": "65",
+        "price": 14000,
+        "rate": 500
+      },
+      {
+        "name": "Squid",
+        "itemId": "sim-4-3",
+        "unit": "kg",
+        "quantity": "45",
+        "price": 19300,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-4-0",
+        "code": "CF-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-1",
+        "code": "CF-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-2",
+        "code": "CF-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-3",
+        "code": "CF-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [],
+    "expected": [
+      "No delivery yet",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Coastal Fisheries",
+      "number": "INV-5017",
+      "currency": "INR",
+      "date": "2026-04-01",
+      "lines": [
+        {
+          "code": "CF-210",
+          "quantity": "115",
+          "price": 15600,
+          "unit": "kg",
+          "net": 1794000,
+          "tax": 89700
+        },
+        {
+          "code": "CF-211",
+          "quantity": "95",
+          "price": 14600,
+          "unit": "kg",
+          "net": 1387000,
+          "tax": 69350
+        },
+        {
+          "code": "CF-212",
+          "quantity": "65",
+          "price": 14000,
+          "unit": "kg",
+          "net": 910000,
+          "tax": 45500
+        },
+        {
+          "code": "CF-213",
+          "quantity": "45",
+          "price": 19300,
+          "unit": "kg",
+          "net": 868500,
+          "tax": 43425
+        }
+      ],
+      "tax": 247975,
+      "total": 5207475
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sourdough bread",
+        "itemId": "sim-5-0",
+        "unit": "pack",
+        "quantity": "115",
+        "price": 17100,
+        "rate": 500
+      },
+      {
+        "name": "Burger buns",
+        "itemId": "sim-5-1",
+        "unit": "pack",
+        "quantity": "95",
+        "price": 16100,
+        "rate": 500
+      },
+      {
+        "name": "Pita bread",
+        "itemId": "sim-5-2",
+        "unit": "pack",
+        "quantity": "65",
+        "price": 15500,
+        "rate": 500
+      },
+      {
+        "name": "Puff pastry",
+        "itemId": "sim-5-3",
+        "unit": "pack",
+        "quantity": "45",
+        "price": 20800,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-5-0",
+        "code": "SF-210",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-1",
+        "code": "SF-211",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-2",
+        "code": "SF-212",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-3",
+        "code": "SF-213",
+        "pack": "1",
+        "unit": "pack"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-5-0",
+        "received": "115",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-1",
+        "received": "95",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-2",
+        "received": "65",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-3",
+        "received": "45",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Tax difference",
+      "Arithmetic error"
+    ],
+    "doc": {
+      "supplier": "Sunrise Foods",
+      "number": "INV-5024",
+      "currency": "INR",
+      "date": "2026-04-02",
+      "lines": [
+        {
+          "code": "SF-210",
+          "quantity": "115",
+          "price": 17100,
+          "unit": "pack",
+          "net": 1966500,
+          "tax": 98325
+        },
+        {
+          "code": "SF-211",
+          "quantity": "95",
+          "price": 16100,
+          "unit": "pack",
+          "net": 1529500,
+          "tax": 76475
+        },
+        {
+          "code": "SF-212",
+          "quantity": "65",
+          "price": 15500,
+          "unit": "pack",
+          "net": 1007500,
+          "tax": 50375
+        },
+        {
+          "code": "SF-213",
+          "quantity": "45",
+          "price": 20800,
+          "unit": "pack",
+          "net": 936000,
+          "tax": 46800
+        }
+      ],
+      "tax": 272175,
+      "total": 5711675
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Royal apples",
+        "itemId": "sim-6-0",
+        "unit": "kg",
+        "quantity": "115",
+        "price": 18600,
+        "rate": 500
+      },
+      {
+        "name": "Bananas",
+        "itemId": "sim-6-1",
+        "unit": "kg",
+        "quantity": "95",
+        "price": 17600,
+        "rate": 500
+      },
+      {
+        "name": "Oranges",
+        "itemId": "sim-6-2",
+        "unit": "kg",
+        "quantity": "65",
+        "price": 17000,
+        "rate": 500
+      },
+      {
+        "name": "Pineapple",
+        "itemId": "sim-6-3",
+        "unit": "kg",
+        "quantity": "45",
+        "price": 22300,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-6-0",
+        "code": "FB-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-1",
+        "code": "FB-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-2",
+        "code": "FB-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-3",
+        "code": "FB-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-6-0",
+        "received": "95",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-1",
+        "received": "95",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-2",
+        "received": "65",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-6-3",
+        "received": "45",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Short delivery",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Fresh Basket",
+      "number": "INV-5031",
+      "currency": "INR",
+      "date": "2026-04-03",
+      "lines": [
+        {
+          "code": "FB-210",
+          "quantity": "115",
+          "price": 18600,
+          "unit": "kg",
+          "net": 2139000,
+          "tax": 106950
+        },
+        {
+          "code": "FB-211",
+          "quantity": "95",
+          "price": 17600,
+          "unit": "kg",
+          "net": 1672000,
+          "tax": 83600
+        },
+        {
+          "code": "FB-212",
+          "quantity": "65",
+          "price": 17000,
+          "unit": "kg",
+          "net": 1105000,
+          "tax": 55250
+        },
+        {
+          "code": "FB-213",
+          "quantity": "45",
+          "price": 22300,
+          "unit": "kg",
+          "net": 1003500,
+          "tax": 50175
+        }
+      ],
+      "tax": 295975,
+      "total": 6215475
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sunflower oil",
+        "itemId": "sim-7-0",
+        "unit": "L",
+        "quantity": "115",
+        "price": 20100,
+        "rate": 500
+      },
+      {
+        "name": "Mustard oil",
+        "itemId": "sim-7-1",
+        "unit": "L",
+        "quantity": "95",
+        "price": 19100,
+        "rate": 500
+      },
+      {
+        "name": "Coconut oil",
+        "itemId": "sim-7-2",
+        "unit": "L",
+        "quantity": "65",
+        "price": 18500,
+        "rate": 500
+      },
+      {
+        "name": "Groundnut oil",
+        "itemId": "sim-7-3",
+        "unit": "L",
+        "quantity": "45",
+        "price": 23800,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-7-0",
+        "code": "HO-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-1",
+        "code": "HO-211",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-2",
+        "code": "HO-212",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-3",
+        "code": "HO-213",
+        "pack": "1",
+        "unit": "L"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-7-0",
+        "received": "115",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-1",
+        "received": "95",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-2",
+        "received": "65",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-3",
+        "received": "45",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Price difference"
+    ],
+    "doc": {
+      "supplier": "Harvest Oils",
+      "number": "INV-5038",
+      "currency": "INR",
+      "date": "2026-04-04",
+      "lines": [
+        {
+          "code": "HO-210",
+          "quantity": "115",
+          "price": 20100,
+          "unit": "L",
+          "net": 2311500,
+          "tax": 115575
+        },
+        {
+          "code": "HO-211",
+          "quantity": "95",
+          "price": 20300,
+          "unit": "L",
+          "net": 1928500,
+          "tax": 96425
+        },
+        {
+          "code": "HO-212",
+          "quantity": "65",
+          "price": 18500,
+          "unit": "L",
+          "net": 1202500,
+          "tax": 60125
+        },
+        {
+          "code": "HO-213",
+          "quantity": "45",
+          "price": 23800,
+          "unit": "L",
+          "net": 1071000,
+          "tax": 53550
+        }
+      ],
+      "tax": 325675,
+      "total": 6839175
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Tomatoes",
+        "itemId": "sim-0-0",
+        "unit": "kg",
+        "quantity": "120",
+        "price": 11200,
+        "rate": 500
+      },
+      {
+        "name": "Red onions",
+        "itemId": "sim-0-1",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 10200,
+        "rate": 500
+      },
+      {
+        "name": "Potatoes",
+        "itemId": "sim-0-2",
+        "unit": "kg",
+        "quantity": "70",
+        "price": 9600,
+        "rate": 500
+      },
+      {
+        "name": "Green capsicum",
+        "itemId": "sim-0-3",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 14900,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-0-0",
+        "code": "GV-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-1",
+        "code": "GV-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-2",
+        "code": "GV-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-0-3",
+        "code": "GV-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-0-0",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-1",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-2",
+        "received": "70",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-0-3",
+        "received": "50",
+        "damaged": "0"
+      }
+    ],
+    "expected": [],
+    "doc": {
+      "supplier": "Green Valley Farms",
+      "number": "INV-5045",
+      "currency": "INR",
+      "date": "2026-04-05",
+      "lines": [
+        {
+          "code": "GV-210",
+          "quantity": "120",
+          "price": 11200,
+          "unit": "kg",
+          "net": 1344000,
+          "tax": 67200
+        },
+        {
+          "code": "GV-211",
+          "quantity": "100",
+          "price": 10200,
+          "unit": "kg",
+          "net": 1020000,
+          "tax": 51000
+        },
+        {
+          "code": "GV-212",
+          "quantity": "70",
+          "price": 9600,
+          "unit": "kg",
+          "net": 672000,
+          "tax": 33600
+        },
+        {
+          "code": "GV-213",
+          "quantity": "50",
+          "price": 14900,
+          "unit": "kg",
+          "net": 745000,
+          "tax": 37250
+        }
+      ],
+      "tax": 189050,
+      "total": 3970050
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Full cream milk",
+        "itemId": "sim-1-0",
+        "unit": "L",
+        "quantity": "120",
+        "price": 12700,
+        "rate": 500
+      },
+      {
+        "name": "Paneer",
+        "itemId": "sim-1-1",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 11700,
+        "rate": 500
+      },
+      {
+        "name": "Butter",
+        "itemId": "sim-1-2",
+        "unit": "kg",
+        "quantity": "70",
+        "price": 11100,
+        "rate": 500
+      },
+      {
+        "name": "Fresh curd",
+        "itemId": "sim-1-3",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 16400,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-1-0",
+        "code": "AM-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-1-1",
+        "code": "AM-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-2",
+        "code": "AM-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-1-3",
+        "code": "AM-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-1-0",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-1",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-1-2",
+        "received": "70",
+        "damaged": "6"
+      },
+      {
+        "itemId": "sim-1-3",
+        "received": "50",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Short delivery",
+      "Damaged",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Amul Dairy",
+      "number": "INV-5052",
+      "currency": "INR",
+      "date": "2026-04-06",
+      "lines": [
+        {
+          "code": "AM-210",
+          "quantity": "120",
+          "price": 12700,
+          "unit": "L",
+          "net": 1524000,
+          "tax": 76200
+        },
+        {
+          "code": "AM-211",
+          "quantity": "100",
+          "price": 11700,
+          "unit": "kg",
+          "net": 1170000,
+          "tax": 58500
+        },
+        {
+          "code": "AM-212",
+          "quantity": "70",
+          "price": 11100,
+          "unit": "kg",
+          "net": 777000,
+          "tax": 38850
+        },
+        {
+          "code": "AM-213",
+          "quantity": "50",
+          "price": 16400,
+          "unit": "kg",
+          "net": 820000,
+          "tax": 41000
+        }
+      ],
+      "tax": 214550,
+      "total": 4505550
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Basmati rice",
+        "itemId": "sim-2-0",
+        "unit": "kg",
+        "quantity": "120",
+        "price": 14200,
+        "rate": 500
+      },
+      {
+        "name": "Wheat flour",
+        "itemId": "sim-2-1",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 13200,
+        "rate": 500
+      },
+      {
+        "name": "Toor dal",
+        "itemId": "sim-2-2",
+        "unit": "kg",
+        "quantity": "70",
+        "price": 12600,
+        "rate": 500
+      },
+      {
+        "name": "Chickpeas",
+        "itemId": "sim-2-3",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 17900,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-2-0",
+        "code": "GG-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-1",
+        "code": "GG-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-2",
+        "code": "GG-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-2-3",
+        "code": "GG-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-2-0",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-1",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-2",
+        "received": "70",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-2-3",
+        "received": "50",
+        "damaged": "0"
+      }
+    ],
+    "expected": [],
+    "doc": {
+      "supplier": "Golden Grain Traders",
+      "number": "INV-5059",
+      "currency": "INR",
+      "date": "2026-04-07",
+      "lines": [
+        {
+          "code": "GG-210",
+          "quantity": "120",
+          "price": 14200,
+          "unit": "kg",
+          "net": 1704000,
+          "tax": 85200
+        },
+        {
+          "code": "GG-211",
+          "quantity": "100",
+          "price": 13200,
+          "unit": "kg",
+          "net": 1320000,
+          "tax": 66000
+        },
+        {
+          "code": "GG-212",
+          "quantity": "70",
+          "price": 12600,
+          "unit": "kg",
+          "net": 882000,
+          "tax": 44100
+        },
+        {
+          "code": "GG-213",
+          "quantity": "50",
+          "price": 17900,
+          "unit": "kg",
+          "net": 895000,
+          "tax": 44750
+        }
+      ],
+      "tax": 240050,
+      "total": 5041050
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Turmeric powder",
+        "itemId": "sim-3-0",
+        "unit": "kg",
+        "quantity": "120",
+        "price": 15700,
+        "rate": 500
+      },
+      {
+        "name": "Chilli powder",
+        "itemId": "sim-3-1",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 14700,
+        "rate": 500
+      },
+      {
+        "name": "Coriander seeds",
+        "itemId": "sim-3-2",
+        "unit": "kg",
+        "quantity": "70",
+        "price": 14100,
+        "rate": 500
+      },
+      {
+        "name": "Black pepper",
+        "itemId": "sim-3-3",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 19400,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-3-0",
+        "code": "MS-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-1",
+        "code": "MS-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-2",
+        "code": "MS-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-3-3",
+        "code": "MS-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-3-0",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-1",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-2",
+        "received": "70",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-3-3",
+        "received": "50",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Unit mismatch"
+    ],
+    "doc": {
+      "supplier": "Malabar Spices",
+      "number": "INV-5066",
+      "currency": "INR",
+      "date": "2026-04-08",
+      "lines": [
+        {
+          "code": "MS-210",
+          "quantity": "120",
+          "price": 15700,
+          "unit": "kg",
+          "net": 1884000,
+          "tax": 94200
+        },
+        {
+          "code": "MS-211",
+          "quantity": "100",
+          "price": 14700,
+          "unit": "kg",
+          "net": 1470000,
+          "tax": 73500
+        },
+        {
+          "code": "MS-212",
+          "quantity": "70",
+          "price": 14100,
+          "unit": "box",
+          "net": 987000,
+          "tax": 49350
+        },
+        {
+          "code": "MS-213",
+          "quantity": "50",
+          "price": 19400,
+          "unit": "kg",
+          "net": 970000,
+          "tax": 48500
+        }
+      ],
+      "tax": 265550,
+      "total": 5576550
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "King prawns",
+        "itemId": "sim-4-0",
+        "unit": "kg",
+        "quantity": "120",
+        "price": 17200,
+        "rate": 500
+      },
+      {
+        "name": "Pomfret",
+        "itemId": "sim-4-1",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 16200,
+        "rate": 500
+      },
+      {
+        "name": "Seer fish",
+        "itemId": "sim-4-2",
+        "unit": "kg",
+        "quantity": "70",
+        "price": 15600,
+        "rate": 500
+      },
+      {
+        "name": "Squid",
+        "itemId": "sim-4-3",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 20900,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-4-0",
+        "code": "CF-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-1",
+        "code": "CF-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-2",
+        "code": "CF-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-4-3",
+        "code": "CF-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-4-0",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-1",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-2",
+        "received": "70",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-4-3",
+        "received": "50",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Over-delivery"
+    ],
+    "doc": {
+      "supplier": "Coastal Fisheries",
+      "number": "INV-5073",
+      "currency": "INR",
+      "date": "2026-04-09",
+      "lines": [
+        {
+          "code": "CF-210",
+          "quantity": "120",
+          "price": 17200,
+          "unit": "kg",
+          "net": 2064000,
+          "tax": 103200
+        },
+        {
+          "code": "CF-211",
+          "quantity": "100",
+          "price": 16200,
+          "unit": "kg",
+          "net": 1620000,
+          "tax": 81000
+        },
+        {
+          "code": "CF-212",
+          "quantity": "70",
+          "price": 15600,
+          "unit": "kg",
+          "net": 1092000,
+          "tax": 54600
+        },
+        {
+          "code": "CF-213",
+          "quantity": "50",
+          "price": 20900,
+          "unit": "kg",
+          "net": 1045000,
+          "tax": 52250
+        }
+      ],
+      "tax": 291050,
+      "total": 6112050
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sourdough bread",
+        "itemId": "sim-5-0",
+        "unit": "pack",
+        "quantity": "120",
+        "price": 18700,
+        "rate": 500
+      },
+      {
+        "name": "Burger buns",
+        "itemId": "sim-5-1",
+        "unit": "pack",
+        "quantity": "100",
+        "price": 17700,
+        "rate": 500
+      },
+      {
+        "name": "Pita bread",
+        "itemId": "sim-5-2",
+        "unit": "pack",
+        "quantity": "70",
+        "price": 17100,
+        "rate": 500
+      },
+      {
+        "name": "Puff pastry",
+        "itemId": "sim-5-3",
+        "unit": "pack",
+        "quantity": "50",
+        "price": 22400,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-5-0",
+        "code": "SF-210",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-1",
+        "code": "SF-211",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-2",
+        "code": "SF-212",
+        "pack": "1",
+        "unit": "pack"
+      },
+      {
+        "itemId": "sim-5-3",
+        "code": "SF-213",
+        "pack": "1",
+        "unit": "pack"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-5-0",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-1",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-2",
+        "received": "70",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-5-3",
+        "received": "50",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Unordered item"
+    ],
+    "doc": {
+      "supplier": "Sunrise Foods",
+      "number": "INV-5080",
+      "currency": "INR",
+      "date": "2026-04-10",
+      "lines": [
+        {
+          "code": "SF-210",
+          "quantity": "120",
+          "price": 18700,
+          "unit": "pack",
+          "net": 2244000,
+          "tax": 112200
+        },
+        {
+          "code": "SF-211",
+          "quantity": "100",
+          "price": 17700,
+          "unit": "pack",
+          "net": 1770000,
+          "tax": 88500
+        },
+        {
+          "code": "SF-212",
+          "quantity": "70",
+          "price": 17100,
+          "unit": "pack",
+          "net": 1197000,
+          "tax": 59850
+        },
+        {
+          "code": "NEW-018",
+          "quantity": "50",
+          "price": 22400,
+          "unit": "pack",
+          "net": 1120000,
+          "tax": 56000
+        }
+      ],
+      "tax": 316550,
+      "total": 6647550
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Royal apples",
+        "itemId": "sim-6-0",
+        "unit": "kg",
+        "quantity": "120",
+        "price": 20200,
+        "rate": 500
+      },
+      {
+        "name": "Bananas",
+        "itemId": "sim-6-1",
+        "unit": "kg",
+        "quantity": "100",
+        "price": 19200,
+        "rate": 500
+      },
+      {
+        "name": "Oranges",
+        "itemId": "sim-6-2",
+        "unit": "kg",
+        "quantity": "70",
+        "price": 18600,
+        "rate": 500
+      },
+      {
+        "name": "Pineapple",
+        "itemId": "sim-6-3",
+        "unit": "kg",
+        "quantity": "50",
+        "price": 23900,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-6-0",
+        "code": "FB-210",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-1",
+        "code": "FB-211",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-2",
+        "code": "FB-212",
+        "pack": "1",
+        "unit": "kg"
+      },
+      {
+        "itemId": "sim-6-3",
+        "code": "FB-213",
+        "pack": "1",
+        "unit": "kg"
+      }
+    ],
+    "deliveries": [],
+    "expected": [
+      "No delivery yet",
+      "Over-billed quantity"
+    ],
+    "doc": {
+      "supplier": "Fresh Basket",
+      "number": "INV-5087",
+      "currency": "INR",
+      "date": "2026-04-11",
+      "lines": [
+        {
+          "code": "FB-210",
+          "quantity": "120",
+          "price": 20200,
+          "unit": "kg",
+          "net": 2424000,
+          "tax": 121200
+        },
+        {
+          "code": "FB-211",
+          "quantity": "100",
+          "price": 19200,
+          "unit": "kg",
+          "net": 1920000,
+          "tax": 96000
+        },
+        {
+          "code": "FB-212",
+          "quantity": "70",
+          "price": 18600,
+          "unit": "kg",
+          "net": 1302000,
+          "tax": 65100
+        },
+        {
+          "code": "FB-213",
+          "quantity": "50",
+          "price": 23900,
+          "unit": "kg",
+          "net": 1195000,
+          "tax": 59750
+        }
+      ],
+      "tax": 342050,
+      "total": 7183050
+    }
+  },
+  {
+    "simulated": true,
+    "ordered": [
+      {
+        "name": "Sunflower oil",
+        "itemId": "sim-7-0",
+        "unit": "L",
+        "quantity": "120",
+        "price": 21700,
+        "rate": 500
+      },
+      {
+        "name": "Mustard oil",
+        "itemId": "sim-7-1",
+        "unit": "L",
+        "quantity": "100",
+        "price": 20700,
+        "rate": 500
+      },
+      {
+        "name": "Coconut oil",
+        "itemId": "sim-7-2",
+        "unit": "L",
+        "quantity": "70",
+        "price": 20100,
+        "rate": 500
+      },
+      {
+        "name": "Groundnut oil",
+        "itemId": "sim-7-3",
+        "unit": "L",
+        "quantity": "50",
+        "price": 25400,
+        "rate": 500
+      }
+    ],
+    "maps": [
+      {
+        "itemId": "sim-7-0",
+        "code": "HO-210",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-1",
+        "code": "HO-211",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-2",
+        "code": "HO-212",
+        "pack": "1",
+        "unit": "L"
+      },
+      {
+        "itemId": "sim-7-3",
+        "code": "HO-213",
+        "pack": "1",
+        "unit": "L"
+      }
+    ],
+    "deliveries": [
+      {
+        "itemId": "sim-7-0",
+        "received": "120",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-1",
+        "received": "100",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-2",
+        "received": "70",
+        "damaged": "0"
+      },
+      {
+        "itemId": "sim-7-3",
+        "received": "50",
+        "damaged": "0"
+      }
+    ],
+    "expected": [
+      "Tax difference",
+      "Arithmetic error"
+    ],
+    "doc": {
+      "supplier": "Harvest Oils",
+      "number": "INV-5094",
+      "currency": "INR",
+      "date": "2026-04-12",
+      "lines": [
+        {
+          "code": "HO-210",
+          "quantity": "120",
+          "price": 21700,
+          "unit": "L",
+          "net": 2604000,
+          "tax": 130200
+        },
+        {
+          "code": "HO-211",
+          "quantity": "100",
+          "price": 20700,
+          "unit": "L",
+          "net": 2070000,
+          "tax": 103500
+        },
+        {
+          "code": "HO-212",
+          "quantity": "70",
+          "price": 20100,
+          "unit": "L",
+          "net": 1407000,
+          "tax": 70350
+        },
+        {
+          "code": "HO-213",
+          "quantity": "50",
+          "price": 25400,
+          "unit": "L",
+          "net": 1270000,
+          "tax": 63500
+        }
+      ],
+      "tax": 367750,
+      "total": 7718750
+    }
+  }
+]

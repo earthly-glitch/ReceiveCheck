@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "ReceiveCheck",
+    "slug": "receivecheck",
+    "scheme": "receivecheck",
+    "version": "1.0.0",
+    "ios": { "bundleIdentifier": "app.receivecheck.mobile" },
+    "android": { "package": "app.receivecheck.mobile" },
+    "plugins": [
+      "expo-secure-store",
+      "expo-sqlite",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Photograph damage to the delivery.",
+          "microphonePermission": false,
+          "photosPermission": false
+        }
+      ]
+    ]
+  }
+}

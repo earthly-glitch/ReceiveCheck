@@ -1,0 +1,315 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Organization {
+  id       String @id @default(uuid()) @map("org_id")
+  name     String
+  price    BigInt @default(0)
+  quantity String @default("0")
+
+  users          User[]
+  sessions       Session[]
+  suppliers      Supplier[]
+  items          Item[]
+  supplieritems  SupplierItem[]
+  purchaseorders PurchaseOrder[]
+  orderlines     OrderLine[]
+  deliverys      Delivery[]
+  deliverylines  DeliveryLine[]
+  deliveryphotos DeliveryPhoto[]
+  invoices       Invoice[]
+  invoicelines   InvoiceLine[]
+  extractionruns ExtractionRun[]
+  matchs         Match[]
+  exceptions     Exception[]
+  decisions      Decision[]
+  auditlogs      AuditLog[]
+  requestkeys    RequestKey[]
+}
+
+model User {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  email     String
+  name      String
+  role      String
+  password  String
+  active    Boolean      @default(true)
+
+  @@unique([orgId, email])
+  @@index([orgId, createdAt])
+  @@map("users")
+}
+
+model Session {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  userId    String       @map("user_id")
+  token     String       @unique
+  csrf      String
+  mobile    Boolean
+  expires   DateTime
+
+  @@index([orgId, createdAt])
+  @@map("sessions")
+}
+
+model Supplier {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  name      String
+
+  @@unique([orgId, name])
+  @@index([orgId, createdAt])
+  @@map("suppliers")
+}
+
+model Item {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  name      String
+  unit      String
+
+  @@unique([orgId, name])
+  @@index([orgId, createdAt])
+  @@map("items")
+}
+
+model SupplierItem {
+  id         String       @id @default(uuid())
+  orgId      String       @map("org_id")
+  org        Organization @relation(fields: [orgId], references: [id])
+  createdAt  DateTime     @default(now()) @map("created_at")
+  supplierId String       @map("supplier_id")
+  code       String
+  itemId     String       @map("item_id")
+  unit       String
+  pack       String
+
+  @@unique([orgId, supplierId, code])
+  @@index([orgId, createdAt])
+  @@map("supplier_items")
+}
+
+model PurchaseOrder {
+  id         String       @id @default(uuid())
+  orgId      String       @map("org_id")
+  org        Organization @relation(fields: [orgId], references: [id])
+  createdAt  DateTime     @default(now()) @map("created_at")
+  number     String
+  supplierId String       @map("supplier_id")
+  assigned   String?
+  status     String
+  version    Int          @default(1)
+  previous   String?      @unique
+  reason     String?
+
+  @@unique([orgId, number])
+  @@index([orgId, createdAt])
+  @@map("purchase_orders")
+}
+
+model OrderLine {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  orderId   String       @map("order_id")
+  itemId    String       @map("item_id")
+  quantity  String
+  price     BigInt
+  rate      Int
+
+  @@unique([orgId, orderId, itemId])
+  @@index([orgId, createdAt])
+  @@map("order_lines")
+}
+
+model Delivery {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  orderId   String       @map("order_id")
+  userId    String       @map("user_id")
+  clientId  String       @map("client_id")
+  version   Int
+  previous  String?      @unique
+  reason    String?
+
+  @@unique([orgId, clientId])
+  @@index([orgId, createdAt])
+  @@map("deliveries")
+}
+
+model DeliveryLine {
+  id         String       @id @default(uuid())
+  orgId      String       @map("org_id")
+  org        Organization @relation(fields: [orgId], references: [id])
+  createdAt  DateTime     @default(now()) @map("created_at")
+  deliveryId String       @map("delivery_id")
+  itemId     String       @map("item_id")
+  received   String
+  damaged    String
+  accepted   String
+
+  @@unique([orgId, deliveryId, itemId])
+  @@index([orgId, createdAt])
+  @@map("delivery_lines")
+}
+
+model DeliveryPhoto {
+  id         String       @id @default(uuid())
+  orgId      String       @map("org_id")
+  org        Organization @relation(fields: [orgId], references: [id])
+  createdAt  DateTime     @default(now()) @map("created_at")
+  deliveryId String       @map("delivery_id")
+  key        String
+  mime       String
+
+  @@index([orgId, createdAt])
+  @@map("delivery_photos")
+}
+
+model Invoice {
+  id         String       @id @default(uuid())
+  orgId      String       @map("org_id")
+  org        Organization @relation(fields: [orgId], references: [id])
+  createdAt  DateTime     @default(now()) @map("created_at")
+  orderId    String       @map("order_id")
+  supplierId String       @map("supplier_id")
+  status     String
+  key        String
+  mime       String
+  number     String?
+  normalized String?
+  date       String?
+  currency   String?
+  tax        BigInt?
+  total      BigInt?
+  risk       BigInt?
+  previous   String?      @unique
+  reason     String?
+  version    Int          @default(1)
+
+  @@unique([orgId, supplierId, normalized])
+  @@index([orgId, createdAt])
+  @@map("invoices")
+}
+
+model InvoiceLine {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  invoiceId String       @map("invoice_id")
+  itemId    String?      @map("item_id")
+  code      String
+  unit      String
+  quantity  String
+  baseQty   String       @map("base_qty")
+  price     BigInt
+  net       BigInt
+  tax       BigInt
+
+  @@index([orgId, createdAt])
+  @@index([orgId, invoiceId])
+  @@map("invoice_lines")
+}
+
+model ExtractionRun {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  invoiceId String       @map("invoice_id")
+  state     String
+  output    Json?
+  error     String?
+  lease     DateTime?
+  attempts  Int          @default(0)
+
+  @@index([orgId, createdAt])
+  @@index([state, createdAt])
+  @@map("extraction_runs")
+}
+
+model Match {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  invoiceId String       @map("invoice_id")
+  result    Json
+
+  @@index([orgId, createdAt])
+  @@map("matches")
+}
+
+model Exception {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  matchId   String       @map("match_id")
+  type      String
+
+  @@index([orgId, createdAt])
+  @@map("exceptions")
+}
+
+model Decision {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  invoiceId String       @map("invoice_id")
+  userId    String       @map("user_id")
+  action    String
+  reason    String?
+
+  @@index([orgId, createdAt])
+  @@map("decisions")
+}
+
+model AuditLog {
+  id        String       @id @default(uuid())
+  orgId     String       @map("org_id")
+  org       Organization @relation(fields: [orgId], references: [id])
+  createdAt DateTime     @default(now()) @map("created_at")
+  userId    String       @map("user_id")
+  action    String
+  entity    String
+  detail    Json?
+
+  @@index([orgId, createdAt])
+  @@map("audit_log")
+}
+
+model RequestKey {
+  id          String       @id @default(uuid())
+  orgId       String       @map("org_id")
+  org         Organization @relation(fields: [orgId], references: [id])
+  createdAt   DateTime     @default(now()) @map("created_at")
+  userId      String       @map("user_id")
+  key         String
+  fingerprint String
+  response    Json
+
+  @@unique([orgId, userId, key])
+  @@index([orgId, createdAt])
+  @@map("request_keys")
+}

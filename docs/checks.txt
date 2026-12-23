@@ -1,0 +1,86 @@
+
+> receivecheck@ check receivecheck
+> pnpm typecheck && pnpm lint && pnpm test
+
+
+> receivecheck@ typecheck receivecheck
+> pnpm -r run typecheck && tsc -p scripts
+
+Scope: 4 of 5 workspace projects
+packages/core typecheck$ tsc --noEmit
+packages/core typecheck: Done
+apps/api typecheck$ tsc --noEmit
+apps/mobile typecheck$ tsc --noEmit
+apps/mobile typecheck: Done
+apps/web typecheck$ tsc --noEmit
+apps/web typecheck: Done
+apps/api typecheck: Done
+
+> receivecheck@ lint receivecheck
+> eslint apps packages scripts
+
+
+> receivecheck@ test receivecheck
+> tsx --test packages/core/*.test.ts apps/*/*.test.ts
+
+✔ scripted provider rejects malformed JSON, nulls, unreadable documents and timeouts (536.983629ms)
+✔ isolated tenants, role enforcement, CSRF, duplicate and simultaneous claims, retry (5180.398681ms)
+✔ scripted provider pipeline on 40 simulated PDFs reports injected field corrections and failures (1588.077627ms)
+ℹ {"simulated":true,"scripted":true,"failed":4,"corrected":4}
+✔ image content validation and PDF page limits (500.008139ms)
+✔ lost acknowledgement retries with stable ID and retains photos (9.944709ms)
+✔ partial and repeated receipts cap approved quantity (6.639608ms)
+✔ pack conversion, half-up, normalization (1.490591ms)
+✔ exceptions and tolerances (1.199214ms)
+✔ malformed extraction and unsafe CSV (6.75774ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18626.203245
+
+Production browser test on simulated data
+Finance signed in
+Purchaser signed in
+Sent order
+Finance signed in
+Uploading
+Manual review
+Verified approval E2E-b129aac3
+
+Next build
+▲ Next.js 16.5.3 (webpack)
+✓ Running next.config.mjs took 723ms
+- Experiments (use with caution):
+  · cpus: 2
+  · proxyClientMaxBodySize: "36mb"
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 65s
+  Running TypeScript ...
+  Finished TypeScript in 13.5s ...
+  Collecting page data using 2 workers ...
+  Generating static pages using 2 workers (0/3) ...
+✓ Generating static pages using 2 workers (3/3) in 3.2s
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ○ /
+└ ○ /_not-found
+
+
+○  (Static)  prerendered as static content
+
+
+Expo Android export
+› android bundles (1):
+_expo/static/js/android/index-db28372ba2dd6f516e8547cad543a905.hbc (2.4MB)
+
+› Files (1):
+metadata.json (1.2KB)
+
+Exported: dist

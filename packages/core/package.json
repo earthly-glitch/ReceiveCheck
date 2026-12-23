@@ -1,0 +1,12 @@
+{
+  "name": "@rc/core",
+  "type": "module",
+  "private": true,
+  "exports": "./index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^4"
+  }
+}
